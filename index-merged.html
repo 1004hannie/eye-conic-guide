@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You're EYE-conic orientation event guide</title>
+  <meta name="description" content="Event guide for SEGi Optometry Orientation - YOU'RE EYE-CONIC - by Cohort 28 for Cohort 30" />
+
+  <!-- Force light mode where possible -->
+  <meta name="color-scheme" content="only light">
+
+  <style>
+    /* Global light mode */
+    html, body, * {
+      background-color: #ffffff !important;
+      color: #000000 !important;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      border-color: #ccc !important; /* for buttons and borders */
+    }
+
+    a { color: #0066cc !important; text-decoration: none; }
+
+    button {
+      background: #f0f0f0 !important;
+      border: 1px solid #ccc !important;
+      color: #000 !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { background: #e0e0e0 !important; }
+
+    /* Warning banner */
+    #dark-warning {
+      display: none;
+      background: #ffdddd;
+      color: #000;
+      padding: 12px;
+      text-align: center;
+      font-weight: bold;
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner for users with dark mode or Samsung Internet -->
+  <div id="dark-warning">
+    ⚠️ This site is best viewed in light mode. Please turn off your browser’s “Dark mode for web pages” or switch to a browser that supports light mode for the best experience.
+  </div>
+
+  <!-- Merged old content starts here -->
+  <h1>You're EYE-conic orientation event guide</h1>
+  <p>Event guide for SEGi Optometry Orientation - YOU'RE EYE-CONIC - by Cohort 28 for Cohort 30</p>
+
+  <a href="#itinerary"><button>Itinerary</button></a>
+  <a href="#faculty"><button>Faculty</button></a>
+  <a href="#sponsors"><button>Sponsors</button></a>
+  <!-- Add any other old sections here (images, schedules, etc.) -->
+  <!-- Merged old content ends here -->
+
+  <script>
+    // Show warning if user is on Samsung Internet
+    const isSamsung = navigator.userAgent.includes("SamsungBrowser");
+
+    // Show warning if user prefers dark mode
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+    if (isSamsung || prefersDark) {
+      document.getElementById("dark-warning").style.display = "block";
+    }
+
+    console.log("Light mode JS loaded ✅");
+  </script>
+
+</body>
+</html>
